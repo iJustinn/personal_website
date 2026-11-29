@@ -3,64 +3,10 @@
   "user": "iJustinn",
   "range": {
     "weeks": 53,
-    "from": "2025-11-23",
-    "to": "2026-11-28"
+    "from": "2025-11-30",
+    "to": "2026-11-29"
   },
   "weeks": [
-    {
-      "start": "2025-11-23",
-      "days": [
-        {
-          "date": "2025-11-23",
-          "count": 0,
-          "level": 0,
-          "weekday": 0,
-          "future": false
-        },
-        {
-          "date": "2025-11-24",
-          "count": 0,
-          "level": 0,
-          "weekday": 1,
-          "future": false
-        },
-        {
-          "date": "2025-11-25",
-          "count": 0,
-          "level": 0,
-          "weekday": 2,
-          "future": false
-        },
-        {
-          "date": "2025-11-26",
-          "count": 0,
-          "level": 0,
-          "weekday": 3,
-          "future": false
-        },
-        {
-          "date": "2025-11-27",
-          "count": 0,
-          "level": 0,
-          "weekday": 4,
-          "future": false
-        },
-        {
-          "date": "2025-11-28",
-          "count": 0,
-          "level": 0,
-          "weekday": 5,
-          "future": false
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0,
-          "level": 0,
-          "weekday": 6,
-          "future": false
-        }
-      ]
-    },
     {
       "start": "2025-11-30",
       "days": [
@@ -2868,57 +2814,115 @@
           "future": false
         }
       ]
+    },
+    {
+      "start": "2026-11-29",
+      "days": [
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "level": 0,
+          "weekday": 0,
+          "future": false
+        },
+        {
+          "date": "2026-11-30",
+          "count": null,
+          "level": null,
+          "weekday": 1,
+          "future": true
+        },
+        {
+          "date": "2026-12-01",
+          "count": null,
+          "level": null,
+          "weekday": 2,
+          "future": true
+        },
+        {
+          "date": "2026-12-02",
+          "count": null,
+          "level": null,
+          "weekday": 3,
+          "future": true
+        },
+        {
+          "date": "2026-12-03",
+          "count": null,
+          "level": null,
+          "weekday": 4,
+          "future": true
+        },
+        {
+          "date": "2026-12-04",
+          "count": null,
+          "level": null,
+          "weekday": 5,
+          "future": true
+        },
+        {
+          "date": "2026-12-05",
+          "count": null,
+          "level": null,
+          "weekday": 6,
+          "future": true
+        }
+      ]
     }
   ],
   "months": [
     {
-      "weekIndex": 1,
+      "weekIndex": 0,
       "label": "Dec"
     },
     {
-      "weekIndex": 5,
+      "weekIndex": 4,
       "label": "Jan"
     },
     {
-      "weekIndex": 10,
+      "weekIndex": 9,
       "label": "Feb"
     },
     {
-      "weekIndex": 14,
+      "weekIndex": 13,
       "label": "Mar"
     },
     {
-      "weekIndex": 18,
+      "weekIndex": 17,
       "label": "Apr"
     },
     {
-      "weekIndex": 22,
+      "weekIndex": 21,
       "label": "May"
     },
     {
-      "weekIndex": 27,
+      "weekIndex": 26,
       "label": "Jun"
     },
     {
-      "weekIndex": 31,
+      "weekIndex": 30,
       "label": "Jul"
     },
     {
-      "weekIndex": 35,
+      "weekIndex": 34,
       "label": "Aug"
     },
     {
-      "weekIndex": 40,
+      "weekIndex": 39,
       "label": "Sep"
     },
     {
-      "weekIndex": 44,
+      "weekIndex": 43,
       "label": "Oct"
     },
     {
-      "weekIndex": 49,
+      "weekIndex": 48,
       "label": "Nov"
+    },
+    {
+      "weekIndex": 52,
+      "label": "Dec"
     }
   ],
-  "generatedAt": "2026-11-28T14:46:08.520Z"
+  "generatedAt": "2026-11-29T14:46:14.428Z"
 }
