@@ -2,6 +2,32 @@
   "schemaVersion": 1,
   "projects": [
     {
+      "id": "task-mac",
+      "title": "ohmytask · macOS Task Manager",
+      "repo": "iJustinn/Task-Mac",
+      "name": "Task-Mac",
+      "description": "",
+      "url": "https://github.com/iJustinn/Task-Mac",
+      "homepage": "",
+      "primaryLanguage": "Swift",
+      "pushedAt": "2026-12-04T02:07:07Z",
+      "updatedAt": "2026-10-19T19:18:51Z",
+      "status": "ok"
+    },
+    {
+      "id": "task",
+      "title": "ohmytask · iOS Task Manager",
+      "repo": "iJustinn/Task",
+      "name": "Task",
+      "description": "Life Management iOS app",
+      "url": "https://github.com/iJustinn/Task",
+      "homepage": "",
+      "primaryLanguage": "Swift",
+      "pushedAt": "2026-12-04T02:07:06Z",
+      "updatedAt": "2026-11-12T05:06:44Z",
+      "status": "ok"
+    },
+    {
       "id": "coin",
       "title": "ohmycoin · iOS Spending Tracker",
       "repo": "iJustinn/Coin",
@@ -38,32 +64,6 @@
       "primaryLanguage": "Swift",
       "pushedAt": "2026-11-26T18:39:15Z",
       "updatedAt": "2026-11-06T04:03:29Z",
-      "status": "ok"
-    },
-    {
-      "id": "task-mac",
-      "title": "ohmytask · macOS Task Manager",
-      "repo": "iJustinn/Task-Mac",
-      "name": "Task-Mac",
-      "description": "",
-      "url": "https://github.com/iJustinn/Task-Mac",
-      "homepage": "",
-      "primaryLanguage": "Swift",
-      "pushedAt": "2026-11-22T01:42:37Z",
-      "updatedAt": "2026-10-19T19:18:51Z",
-      "status": "ok"
-    },
-    {
-      "id": "task",
-      "title": "ohmytask · iOS Task Manager",
-      "repo": "iJustinn/Task",
-      "name": "Task",
-      "description": "Life Management iOS app",
-      "url": "https://github.com/iJustinn/Task",
-      "homepage": "",
-      "primaryLanguage": "Swift",
-      "pushedAt": "2026-11-22T01:29:35Z",
-      "updatedAt": "2026-11-12T05:06:44Z",
       "status": "ok"
     },
     {
