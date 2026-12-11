@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "projects": [
     {
+      "id": "coin",
+      "title": "ohmycoin · iOS Spending Tracker",
+      "repo": "iJustinn/Coin",
+      "name": "Coin",
+      "description": "Daily spending tracker.",
+      "url": "https://github.com/iJustinn/Coin",
+      "homepage": "",
+      "primaryLanguage": "Swift",
+      "pushedAt": "2026-12-11T21:51:44Z",
+      "updatedAt": "2026-11-05T21:56:10Z",
+      "status": "ok"
+    },
+    {
       "id": "task",
       "title": "ohmytask · iOS Task Manager",
       "repo": "iJustinn/Task",
@@ -38,19 +51,6 @@
       "primaryLanguage": "Swift",
       "pushedAt": "2026-12-04T02:07:07Z",
       "updatedAt": "2026-10-19T19:18:51Z",
-      "status": "ok"
-    },
-    {
-      "id": "coin",
-      "title": "ohmycoin · iOS Spending Tracker",
-      "repo": "iJustinn/Coin",
-      "name": "Coin",
-      "description": "Daily spending tracker.",
-      "url": "https://github.com/iJustinn/Coin",
-      "homepage": "",
-      "primaryLanguage": "Swift",
-      "pushedAt": "2026-12-01T03:51:16Z",
-      "updatedAt": "2026-11-05T21:56:10Z",
       "status": "ok"
     },
     {
