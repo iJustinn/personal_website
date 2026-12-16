@@ -4,7 +4,7 @@
   "range": {
     "weeks": 53,
     "from": "2025-12-14",
-    "to": "2026-12-14"
+    "to": "2026-12-16"
   },
   "weeks": [
     {
@@ -2780,36 +2780,36 @@
         },
         {
           "date": "2026-12-08",
-          "count": 2,
+          "count": 3,
           "level": 1,
           "weekday": 2,
           "future": false
         },
         {
           "date": "2026-12-09",
-          "count": 0,
-          "level": 0,
+          "count": 18,
+          "level": 2,
           "weekday": 3,
           "future": false
         },
         {
           "date": "2026-12-10",
-          "count": 1,
-          "level": 1,
+          "count": 20,
+          "level": 2,
           "weekday": 4,
           "future": false
         },
         {
           "date": "2026-12-11",
-          "count": 0,
-          "level": 0,
+          "count": 15,
+          "level": 2,
           "weekday": 5,
           "future": false
         },
         {
           "date": "2026-12-12",
-          "count": 0,
-          "level": 0,
+          "count": 25,
+          "level": 2,
           "weekday": 6,
           "future": false
         }
@@ -2820,31 +2820,31 @@
       "days": [
         {
           "date": "2026-12-13",
-          "count": 2,
+          "count": 5,
           "level": 1,
           "weekday": 0,
           "future": false
         },
         {
           "date": "2026-12-14",
-          "count": 0,
-          "level": 0,
+          "count": 9,
+          "level": 1,
           "weekday": 1,
           "future": false
         },
         {
           "date": "2026-12-15",
-          "count": null,
-          "level": null,
+          "count": 16,
+          "level": 2,
           "weekday": 2,
-          "future": true
+          "future": false
         },
         {
           "date": "2026-12-16",
-          "count": null,
-          "level": null,
+          "count": 0,
+          "level": 0,
           "weekday": 3,
-          "future": true
+          "future": false
         },
         {
           "date": "2026-12-17",
@@ -2920,5 +2920,5 @@
       "label": "Dec"
     }
   ],
-  "generatedAt": "2026-12-14T23:56:29.404Z"
+  "generatedAt": "2026-12-16T01:45:12.671Z"
 }
