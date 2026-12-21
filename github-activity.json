@@ -4,7 +4,7 @@
   "range": {
     "weeks": 53,
     "from": "2025-12-21",
-    "to": "2026-12-20"
+    "to": "2026-12-21"
   },
   "weeks": [
     {
@@ -2766,15 +2766,15 @@
       "days": [
         {
           "date": "2026-12-13",
-          "count": 5,
+          "count": 11,
           "level": 1,
           "weekday": 0,
           "future": false
         },
         {
           "date": "2026-12-14",
-          "count": 9,
-          "level": 1,
+          "count": 24,
+          "level": 2,
           "weekday": 1,
           "future": false
         },
@@ -2801,8 +2801,8 @@
         },
         {
           "date": "2026-12-18",
-          "count": 23,
-          "level": 2,
+          "count": 33,
+          "level": 3,
           "weekday": 5,
           "future": false
         },
@@ -2820,17 +2820,17 @@
       "days": [
         {
           "date": "2026-12-20",
-          "count": 0,
-          "level": 0,
+          "count": 2,
+          "level": 1,
           "weekday": 0,
           "future": false
         },
         {
           "date": "2026-12-21",
-          "count": null,
-          "level": null,
+          "count": 0,
+          "level": 0,
           "weekday": 1,
-          "future": true
+          "future": false
         },
         {
           "date": "2026-12-22",
@@ -2920,5 +2920,5 @@
       "label": "Dec"
     }
   ],
-  "generatedAt": "2026-12-20T11:24:15.119Z"
+  "generatedAt": "2026-12-21T13:51:05.627Z"
 }

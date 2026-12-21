@@ -2,19 +2,6 @@
   "schemaVersion": 1,
   "projects": [
     {
-      "id": "body",
-      "title": "ohmybody · iOS Health Dashboard",
-      "repo": "iJustinn/Body",
-      "name": "Body",
-      "description": "Health data visualization app.",
-      "url": "https://github.com/iJustinn/Body",
-      "homepage": "",
-      "primaryLanguage": "Swift",
-      "pushedAt": "2026-12-20T03:57:13Z",
-      "updatedAt": "2026-11-06T04:03:29Z",
-      "status": "ok"
-    },
-    {
       "id": "snap",
       "title": "ohmysnap · iOS Instant Photo & Film",
       "repo": "iJustinn/Snap",
@@ -23,8 +10,21 @@
       "url": "https://github.com/iJustinn/Snap",
       "homepage": "",
       "primaryLanguage": "Swift",
-      "pushedAt": "2026-12-19T00:56:43Z",
+      "pushedAt": "2026-12-21T04:23:20Z",
       "updatedAt": "2026-11-06T03:59:26Z",
+      "status": "ok"
+    },
+    {
+      "id": "body",
+      "title": "ohmybody · iOS Health Dashboard",
+      "repo": "iJustinn/Body",
+      "name": "Body",
+      "description": "Health data visualization app.",
+      "url": "https://github.com/iJustinn/Body",
+      "homepage": "",
+      "primaryLanguage": "Swift",
+      "pushedAt": "2026-12-21T03:01:13Z",
+      "updatedAt": "2026-11-06T04:03:29Z",
       "status": "ok"
     },
     {
