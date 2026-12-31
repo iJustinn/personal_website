@@ -4,7 +4,7 @@
   "range": {
     "weeks": 53,
     "from": "2025-12-28",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "weeks": [
     {
@@ -2841,17 +2841,17 @@
         },
         {
           "date": "2026-12-30",
-          "count": 1,
-          "level": 1,
+          "count": 19,
+          "level": 2,
           "weekday": 3,
           "future": false
         },
         {
           "date": "2026-12-31",
-          "count": null,
-          "level": null,
+          "count": 0,
+          "level": 0,
           "weekday": 4,
-          "future": true
+          "future": false
         },
         {
           "date": "2027-01-01",
@@ -2924,5 +2924,5 @@
       "label": "Jan"
     }
   ],
-  "generatedAt": "2026-12-30T13:25:49.742Z"
+  "generatedAt": "2026-12-31T13:40:55.948Z"
 }
