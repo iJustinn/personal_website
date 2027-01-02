@@ -4,7 +4,7 @@
   "range": {
     "weeks": 53,
     "from": "2025-12-28",
-    "to": "2027-01-01"
+    "to": "2027-01-02"
   },
   "weeks": [
     {
@@ -2463,7 +2463,7 @@
         },
         {
           "date": "2026-11-11",
-          "count": 19,
+          "count": 20,
           "level": 2,
           "weekday": 3,
           "future": false
@@ -2484,7 +2484,7 @@
         },
         {
           "date": "2026-11-14",
-          "count": 29,
+          "count": 32,
           "level": 3,
           "weekday": 6,
           "future": false
@@ -2531,14 +2531,14 @@
         },
         {
           "date": "2026-11-20",
-          "count": 4,
+          "count": 8,
           "level": 1,
           "weekday": 5,
           "future": false
         },
         {
           "date": "2026-11-21",
-          "count": 14,
+          "count": 18,
           "level": 2,
           "weekday": 6,
           "future": false
@@ -2632,7 +2632,7 @@
         },
         {
           "date": "2026-12-03",
-          "count": 6,
+          "count": 11,
           "level": 1,
           "weekday": 4,
           "future": false
@@ -2665,7 +2665,7 @@
         },
         {
           "date": "2026-12-07",
-          "count": 18,
+          "count": 21,
           "level": 2,
           "weekday": 1,
           "future": false
@@ -2712,8 +2712,8 @@
       "days": [
         {
           "date": "2026-12-13",
-          "count": 11,
-          "level": 1,
+          "count": 15,
+          "level": 2,
           "weekday": 0,
           "future": false
         },
@@ -2855,17 +2855,17 @@
         },
         {
           "date": "2027-01-01",
-          "count": 1,
-          "level": 1,
+          "count": 18,
+          "level": 2,
           "weekday": 5,
           "future": false
         },
         {
           "date": "2027-01-02",
-          "count": null,
-          "level": null,
+          "count": 0,
+          "level": 0,
           "weekday": 6,
-          "future": true
+          "future": false
         }
       ]
     }
@@ -2924,5 +2924,5 @@
       "label": "Jan"
     }
   ],
-  "generatedAt": "2027-01-01T14:12:16.432Z"
+  "generatedAt": "2027-01-02T12:48:53.972Z"
 }
